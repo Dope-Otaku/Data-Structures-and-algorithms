@@ -38,4 +38,7 @@ dct = {'key1':'value1', 'key2':'value2', 'key3':'value3', 'key4':'value4'}
 dct.popitem() # removes the last item
 del dct['key2'] # removes key2 item
 
-print(person.values())
+# print(person.values())
+
+for key, value in person.items():
+    print(key, value)

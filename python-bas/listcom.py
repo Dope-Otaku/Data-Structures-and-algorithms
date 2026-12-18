@@ -29,5 +29,15 @@ names = [[('Asabeneh', 'Yetayeh')], [('David', 'Smith')], [('Donald', 'Trump')],
 # output = ['Asabeneh Yetaeyeh', 'David Smith', 'Donald Trump', 'Bill Gates']
 
 
-output = [(' ').join(name) for sublist in names for name in sublist]
+# output = [(' ').join(name) for sublist in names for name in sublist]
+# print(output)
+
+
+countries = [[('Finland', 'Helsinki')], [('Sweden', 'Stockholm')], [('Norway', 'Oslo')]]
+# output:
+# [{'country': 'FINLAND', 'city': 'HELSINKI'},
+# {'country': 'SWEDEN', 'city': 'STOCKHOLM'},
+# {'country': 'NORWAY', 'city': 'OSLO'}]
+
+output = [dict(country=name[0], city=name[1]) for sublist in countries for name in sublist]
 print(output)

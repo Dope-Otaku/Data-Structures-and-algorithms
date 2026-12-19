@@ -18,7 +18,11 @@ try:
     dob = int(input("date of birth? "))
     age = year - dob
     print(f"you are {feed} and your age is {age}")
-except:
-    print("something went wrong")
+except TypeError:
+    print(f"typeerror occured somewhere {TypeError}")
+except NameError:
+    print(f"nameerror occured at this point {NameError}")
+except ValueError:
+    print(f"valuerror occured at this point {ValueError}")
 finally:
     print("block has been performed!")

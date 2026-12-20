@@ -1,5 +1,5 @@
 import webbrowser
-import requests
+# import requests
 
 
 urls = [
@@ -14,8 +14,8 @@ urls = [
 url = 'https://www.w3.org/TR/PNG/iso_8859-1.txt'
 
 
-request = requests.get(url)
-print(request.status_codes)
-print(request.headers)
-print(request.text)
-print(request.json)
+# request = requests.get(url)
+# print(request.status_codes)
+# print(request.headers)
+# print(request.text)
+# print(request.json)
